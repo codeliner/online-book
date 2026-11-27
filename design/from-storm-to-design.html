@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>12&nbsp; From Understanding to Structure – The Living Specification</title>
+<title>12&nbsp; From Storm to Design – The Living Specification</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f98dc43e679eeb8440fe519c44f4150.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1924dcf40ccedea596d5db8558594c5f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2142bbc336692ff72e2aae9faaf46339.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -186,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-understanding-to-structure.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/from-understanding-to-structure.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -316,8 +316,8 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../design/from-understanding-to-structure.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></span></a>
+  <a href="../design/from-storm-to-design.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -462,15 +462,26 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#start-with-an-event" id="toc-start-with-an-event" class="nav-link active" data-scroll-target="#start-with-an-event"><span class="header-section-number">12.1</span> Start with an event</a></li>
+  <li><a href="#let-the-agent-build-a-wireframe" id="toc-let-the-agent-build-a-wireframe" class="nav-link" data-scroll-target="#let-the-agent-build-a-wireframe"><span class="header-section-number">12.2</span> Let the agent build a wireframe</a></li>
+  <li><a href="#behavior-by-example" id="toc-behavior-by-example" class="nav-link" data-scroll-target="#behavior-by-example"><span class="header-section-number">12.3</span> Behavior by Example</a></li>
+  <li><a href="#write-slices-and-read-slices" id="toc-write-slices-and-read-slices" class="nav-link" data-scroll-target="#write-slices-and-read-slices"><span class="header-section-number">12.4</span> Write Slices and Read Slices</a></li>
+  <li><a href="#the-question-nobody-expected" id="toc-the-question-nobody-expected" class="nav-link" data-scroll-target="#the-question-nobody-expected"><span class="header-section-number">12.5</span> The question nobody expected</a></li>
+  <li><a href="#three-hours-later" id="toc-three-hours-later" class="nav-link" data-scroll-target="#three-hours-later"><span class="header-section-number">12.6</span> Three hours later</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-understanding-to-structure.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/from-understanding-to-structure.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></h1>
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></h1>
 </div>
 
 
@@ -487,21 +498,172 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-collaborative-kennel-management-workshop.png" class="img-fluid figure-img"></p>
+<figcaption>Collaborative Kennel Management Workshop</figcaption>
+</figure>
 </div>
-<div class="callout-title-container flex-fill">
-Coming soon
+<p>Three hours. That’s what Leon and Alex agreed on for the first working session in prooph board. It isn’t much time to introduce a new way of modeling, explain the tool, and help a team turn the discoveries from its first Event Storming workshop into something they can actually work with.</p>
+<p>But perhaps that’s a good thing. There is no time for a long introduction, and nobody wants to spend the morning listening to a presentation. The team is here to build something.</p>
+<p>Leon has already discussed the agenda with Alex. They agreed on Kennel Management as the starting point. During the workshop with Sarah, the team discovered that the Occupancy Board depends on a whole area of information about the shelter’s physical infrastructure. Before anyone can understand which kennels are occupied, the system needs to know which kennels exist, how they are organized, and what distinguishes one from another.</p>
+<p>That makes Kennel Management a useful first topic. It is contained enough to explore in a few hours, but it is also connected to something the team already understands: the Occupancy Board.</p>
+<p>Chris joins the remote session with a little preparation of his own. He has connected an AI agent to prooph board through MCP and installed several skills from the prooph board <a href="https://skills.prooph-board.com/" target="_blank" rel="noopener noreferrer">skills repository</a><sup>1</sup>. Alex sent the team a list beforehand, and Chris picked the Event Modeling, Navigation, HTML Wireframe, Example Data, and Scenarios skills.</p>
+<p>He is particularly curious about what the agent can do with the model. For him, this is one of the most interesting parts of the experiment.</p>
+<p>The team opens prooph board. There is an empty chapter waiting for them.</p>
+<section id="start-with-an-event" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="start-with-an-event"><span class="header-section-number">12.1</span> Start with an event</h2>
+<p>Alex suggests that they begin with the first event in the Kennel Setup process: <span class="u-event">Kennel Added</span>.</p>
+<p>They create a new chapter called Kennel Setup in the Kennel Management context and place the event in the system lane.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-kennel-added-event.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Kennel Added Event</figcaption>
+</figure>
 </div>
+<p>Before they continue, Alex gives them a quick orientation. An Event Model in prooph board is organized into contexts and chapters. The context groups related concepts into a module of the software system. Finding the right boundaries isn’t always straightforward. It depends on the domain, the company’s value chain, its business units, and the number of teams working on the software.</p>
+<p>For Shelter Flow, however, there is only one team. They don’t need to coordinate ownership boundaries with other development teams, so they can follow the natural boundaries they discover in the domain.</p>
+<p>Within a context, chapters describe individual processes. Each chapter has one process and one outcome. If a decision leads to alternative outcomes, the corresponding branch can be modeled in a subchapter starting at that decision point.</p>
+<p>Alex also explains the lanes. User-role lanes show who participates in the process. System lanes show which software module or context is involved. Between them sits the information-flow lane. It represents the communication between users and the system, carrying information into and out of the software.</p>
+<p>There is a <a href="https://flow.prooph-board.com/workspaces/660a4c43-8d8d-43be-9f24-fe5865cecd59/4aeab816-502d-4845-aa09-6a1e2645a4cb" target="_blank" rel="noopener noreferrer">Getting Started Guide</a><sup>2</sup> in prooph board that explains the structure and the available elements in more detail. Alex points the team to it rather than walking through every modeling element now. They have only three hours, after all.</p>
+<p>The team is ready to continue.</p>
+<p>Starting with an event feels a little unusual to Kim. She is used to beginning with the user experience, often by sketching a screen or mapping a journey. But the event gives them a concrete outcome to work toward. Something happens in the system: a kennel is added.</p>
+<p>So what does someone need to do to make that happen?</p>
+<p>They imagine a screen with a form for entering kennel information. The team places a UI sticky called <span class="u-ui">Kennel Form</span> in the user-role lane and writes down what the screen should do.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-kennel-form.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Kennel Form UI</figcaption>
+</figure>
 </div>
-<div class="callout-body-container callout-body">
-<p>This chapter is currently being written. It will explain how the understanding gained through storming transforms into a structured design and why design is a discipline, not a one-time activity.</p>
+<p>Then comes the question of <strong>who</strong> uses it.</p>
+<p>A kennel doesn’t add itself, and the person entering the information is probably not an ordinary shelter visitor. They discuss the role for a moment. Perhaps it is a <strong>Shelter Admin</strong>.</p>
+<p>Leon looks at the name on the lane label. It is a reasonable assumption, but they should eventually confirm that Sarah uses the same terminology. For now, it gives them a role to work with.</p>
+<p>Next, they add a command to the information-flow lane between the UI sticky and the Kennel Added event. They call it <span class="u-command">Add Kennel</span>.</p>
+<p>The command describes the request the user sends to the system. The team lists the information that needs to be provided about a kennel. They already have a list of properties from the workshop, so they don’t need to invent everything from scratch. They bring those findings into the command.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-add-kennel-command.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Add Kennel Command</figcaption>
+</figure>
 </div>
+<p>The model is beginning to take shape. There is an outcome, a user interaction, a user role, and a command connecting the two.</p>
+</section>
+<section id="let-the-agent-build-a-wireframe" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="let-the-agent-build-a-wireframe"><span class="header-section-number">12.2</span> Let the agent build a wireframe</h2>
+<p>Chris has been waiting for this moment.</p>
+<p>He selects the UI sticky, copies its deep link, and hands it to his AI agent. The agent has access to prooph board through MCP. But simply giving an agent access to a tool doesn’t mean it knows how to use it effectively.</p>
+<p>That’s why Chris installed the Navigation Skill. It teaches the agent how to follow a prooph board deep link, locate the corresponding element, and work with the model. The HTML Wireframe Skill provides the instructions for turning a UI element into an HTML wireframe.</p>
+<p>Chris asks the agent to draft the Kennel Form.</p>
+<p>The agent locates the UI element and checks the <span class="u-command">Add Kennel</span> command for the information the form needs to collect. It then creates a basic HTML wireframe.</p>
+<p>A moment later, Chris shares the result.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-kennel-form-wireframe.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Kennel Form Wireframe</figcaption>
+</figure>
 </div>
+<p>The form is simple. It isn’t particularly beautiful, and it doesn’t follow a design system. But it gives the team something concrete to look at.</p>
+<p>Kim studies the result. She notices a few things she wants to discuss, but the team doesn’t need a polished interface yet. The purpose is to make the interaction tangible enough to validate the information they have in mind.</p>
+<p>They could create a design system and add reusable HTML snippets to prooph board. That way, all wireframes could share the same look and feel. Alex briefly explains how snippets can be organized and reused, but the team leaves that for another session. A basic wireframe is perfectly sufficient for now.</p>
+<p>Chris is pleased. He doesn’t need to explain the entire model to the agent or copy a list of requirements into a separate prompt. The agent follows the link, reads the relevant information, and uses the skills to produce the artifact.</p>
+<p>Of course, the result still needs human attention. The team has to decide whether the form makes sense. The agent doesn’t know whether the kennel information they collected during the workshop is complete, or whether the fields reflect how Sarah and her colleagues actually work.</p>
+<p>But it gives them a useful starting point. What should happen when the command arrives? The team now has a UI and a command. The next step is to describe the expected behavior.</p>
+</section>
+<section id="behavior-by-example" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="behavior-by-example"><span class="header-section-number">12.3</span> Behavior by Example</h2>
+<p>Chris asks his agent to generate Given-When-Then scenarios for the Add Kennel use case. The Scenarios Skill explains the expected format and teaches the agent how to write the scenarios into the slice details associated with the model.</p>
+<p>The result appears in the sidebar.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-add-kennel-gwts.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Given-When-Then Scenarios for Add Kennel</figcaption>
+</figure>
+</div>
+<p>They go through the scenarios together.</p>
+<p>Do they describe what should happen when a Shelter Admin submits the form with valid information? What happens when required information is missing? Should the system reject the request? What error should the user see?</p>
+<p>They discuss the generated scenarios and correct them where necessary. The agent can help them formulate examples, but it cannot decide what the business expects. That remains the team’s responsibility.</p>
+<p>Some scenarios are straightforward. Others require a little more thought. They make sure that the unhappy paths are covered as well, because a command specification that only describes the successful case leaves quite a lot open.</p>
+</section>
+<section id="write-slices-and-read-slices" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="write-slices-and-read-slices"><span class="header-section-number">12.4</span> Write Slices and Read Slices</h2>
+<p>By now, the team has its first <strong>Write Slice</strong>.</p>
+<p>The term is new to some of them, but the idea is quite tangible. A user provides information through a UI, the system receives a command, and the command produces an event when the request is accepted. The slice brings these elements together with scenarios describing the expected behavior.</p>
+<p>The model is no longer just a picture of a process. It contains details that can guide implementation and validation.</p>
+<p>The next step in the chapter is to show the newly added kennel.</p>
+<p>The team adds another UI element to a follow-up slice and calls it <span class="u-ui">Kennel Overview</span>. It describes a screen showing the kennels known to the system.</p>
+<p>But a screen alone doesn’t tell them what information it displays. They need to describe the information provided to the UI as well.</p>
+<p>They place a green sticky note in the information-flow lane below the <span class="u-ui">Kennel Overview</span> UI element: <span class="u-information">Kennel List</span>. On the sticky, they write down the information the screen needs.</p>
+<p>Alex suggests that they try the Example Data Skill.</p>
+<p>Chris gives the agent the link to the green sticky. The skill teaches it to write example data as YAML code blocks in the sticky note’s Markdown content. Prooph board sticky notes support Markdown, and YAML is a convenient format for expressing structured examples without making them difficult to read.</p>
+<p>The agent drafts an example.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-kennel-list-example-data.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Kennel List with example data</figcaption>
+</figure>
+</div>
+<p>This changes the conversation a little. A list of properties is useful, but it doesn’t necessarily tell everyone what those properties mean or how they fit together. An example makes the information more concrete. The team can look at an actual representation and ask whether it makes sense.</p>
+<p>They discuss the result and adjust it.</p>
+<p>This is one of those small things that can make a big difference. It’s easy to agree that a kennel has certain properties. It’s harder to agree on what those properties represent when someone has to put actual values into them.</p>
+<p>The example gives them something to reason about. And now, they’ve also designed a <strong>Read Slice</strong>.</p>
+<p>The team continues in the same way. They add the slices for updating kennel information and deleting a kennel. Chris uses the agent to help draft the wireframes and scenarios. The team reviews the results and fills in the details.</p>
+<p>The chapter grows. Add, overview, update, and delete. The basic process of setting up and maintaining the shelter’s kennel infrastructure is now visible in one place.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-complete-kennel-setup-flow.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Complete Kennel Setup flow</figcaption>
+</figure>
+</div>
+<p>And then they reach the delete scenarios.</p>
+</section>
+<section id="the-question-nobody-expected" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="the-question-nobody-expected"><span class="header-section-number">12.5</span> The question nobody expected</h2>
+<p>At first, deleting a kennel seems straightforward. A Shelter Admin selects a kennel and requests its deletion. The system removes it from the list.</p>
+<p>But one of the scenarios raises a question.</p>
+<p>What happens if the kennel is currently occupied?</p>
+<p>The team pauses.</p>
+<p>A kennel is not just a record in a database. It represents a physical space in the shelter. If an animal is staying there, deleting the kennel is not simply a matter of removing an entry from the system.</p>
+<p>Kim immediately sees a problem with the assumed interaction. What should the Shelter Admin see if they try to delete an occupied kennel? Should the delete action even be available?</p>
+<p>Chris starts thinking about the system behavior. The command needs some way to know whether the kennel is occupied. But where does that information come from? Is occupancy part of Kennel Management, or does another part of the system own it?</p>
+<p>Leon looks at the scenario again. They have a process for adding, updating, and deleting kennels, but they don’t yet understand the circumstances under which deletion is allowed.</p>
+<p>And that is the interesting part.</p>
+<p>Nobody looks disappointed that they cannot finish the scenario. Quite the opposite. The question creates a little excitement around the table. They have just uncovered something that wasn’t obvious when they started modeling the chapter.</p>
+<p>The team knows that kennels can be occupied. They know that the Occupancy Board is an important view of the shelter. But they haven’t yet discussed what that means for the lifecycle of a kennel.</p>
+<p>They don’t try to invent an answer.</p>
+<p>Instead, they mark the question as a Hot Spot in the model. It needs to be discussed with Sarah.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch11-occupied-kennel-hot-spot.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Occupied Kennel Hot Spot</figcaption>
+</figure>
+</div>
+<p>The team now has a concrete question to take back to the domain expert. And it is a much better question than simply asking Sarah whether a kennel can be deleted.</p>
+<p>They can show her the process, explain the situation, and ask what should happen when someone wants to remove a kennel that still has an animal in it.</p>
+<p>The model makes the uncertainty visible. More importantly, it gives them a place to investigate it.</p>
+</section>
+<section id="three-hours-later" class="level2" data-number="12.6">
+<h2 data-number="12.6" class="anchored" data-anchor-id="three-hours-later"><span class="header-section-number">12.6</span> Three hours later</h2>
+<p>The team has a complete first version of the Kennel Setup chapter. It includes the <span class="u-command">Add Kennel</span>, <span class="u-ui">Kennel Overview</span>, <span class="u-command">Edit Kennel</span>, and <span class="u-command">Delete Kennel</span> use cases. The UI elements, commands, events, information, and scenarios are all there. The Hot Spot <span class="u-hotspot">Occupied Kennel Removal</span> marks the one business question they need to clarify with Sarah.</p>
+<p>There are still plenty of things Alex could show them.</p>
+<p>He gives them a quick introduction to organizing reusable HTML snippets and explains how work items can be organized around the model. He also shows them the first steps involved in translating a chapter into source code.</p>
+<p>Chris is particularly interested in the last part. He already has an agent connected to the model, and he can imagine where this might lead. But they don’t have time to explore the implementation workflow in detail.</p>
+<p>That is fine. The team doesn’t need to master every capability today.</p>
+<p>Alex points them towards the Getting Started Guide and the skills repository. They now know where to find the instructions and reference material when they need them. The next steps will become clearer as they start using the model in their everyday work.</p>
+<p>Leon looks at the chapter one more time. Three hours ago, it was an empty space in prooph board. Now it contains a process that the whole team can inspect and discuss.</p>
+<p>Of course, the model isn’t complete in the sense that every question has an answer. The Hot Spot makes that quite obvious. But the team knows what they understand, what they have specified, and what they still need to investigate.</p>
+<p>And perhaps that is the most interesting result of the session.</p>
+<p>They don’t leave with a set of diagrams that Alex created for them. They leave with a model they created themselves, and they already know how to continue working on it.</p>
+<p>The next time they talk to Sarah, they have something to show her. Something concrete enough to challenge, correct, and improve.</p>
+<p>For now, Kennel Management is a good start.</p>
+<hr>
+<ol type="1">
+<li>Link to skills repository</li>
+<li>Link to pbulic workspace: Getting Started Guide (login required)</li>
+</ol>
 
 
+</section>
 
 </main> <!-- /main -->
 <script>
@@ -528,12 +690,114 @@ document.addEventListener('DOMContentLoaded', function() {
       <a class="reference-model-cta" href="https://flow.prooph-board.com/workspaces/6a1e495d-a382-425c-a440-0503b2dea707/577e6648-bc16-4cf9-85a0-359ba95b0f39" target="_blank">
         <img class="reference-model-icon" src="${iconSrc}" alt="prooph board" width="24" height="24">
         <span class="reference-model-text">
-          <span class="reference-model-title">Animal Shelter Reference Model</span>
+          <span class="reference-model-title">Shelter Flow Reference Model</span>
           <span class="reference-model-desc">Explore the model the Shelter Flow team designs and uses as specification for Agentic Engineering, on prooph board. Free account required.</span>
         </span>
       </a>
     `);
   }
+});
+</script>
+<style>
+.image-zoom-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.image-zoom-overlay.visible {
+  display: flex;
+}
+
+.image-zoom-content {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.image-zoom-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  color: hsl(220, 15%, 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.image-zoom-close:hover {
+  background-color: hsl(211, 90%, 95%);
+  transform: scale(1.1);
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var images = document.querySelectorAll('img.img-zoom');
+  
+  images.forEach(function(img) {
+    img.addEventListener('click', function() {
+      var overlay = document.createElement('div');
+      overlay.className = 'image-zoom-overlay';
+      
+      var content = img.cloneNode();
+      content.className = 'image-zoom-content';
+      
+      var closeBtn = document.createElement('button');
+      closeBtn.className = 'image-zoom-close';
+      closeBtn.innerHTML = '×';
+      closeBtn.setAttribute('aria-label', 'Close image');
+      
+      overlay.appendChild(content);
+      overlay.appendChild(closeBtn);
+      document.body.appendChild(overlay);
+      
+      function closeImage() {
+        overlay.classList.remove('visible');
+        setTimeout(function() {
+          overlay.remove();
+        }, 300);
+      }
+      
+      closeBtn.addEventListener('click', closeImage);
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) {
+          closeImage();
+        }
+      });
+      
+      overlay.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          closeImage();
+        }
+      });
+      
+      setTimeout(function() {
+        overlay.classList.add('visible');
+      }, 10);
+      
+      content.focus();
+    });
+  });
 });
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

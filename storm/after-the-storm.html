@@ -30,7 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../design/from-understanding-to-structure.html" rel="next">
+<link href="../design/from-storm-to-design.html" rel="next">
 <link href="../storm/from-events-to-screens.html" rel="prev">
 <link href="../images/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js"></script>
@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f98dc43e679eeb8440fe519c44f4150.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1924dcf40ccedea596d5db8558594c5f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2142bbc336692ff72e2aae9faaf46339.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -316,8 +316,8 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../design/from-understanding-to-structure.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></span></a>
+  <a href="../design/from-storm-to-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -503,7 +503,7 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Leon booking a training session</figcaption>
 </figure>
 </div>
-<p>Leon sits at his desk, looking at the <a href="https://flow.prooph-board.com/workspaces/6a1e495d-a382-425c-a440-0503b2dea707/8a7b9b08-a163-4321-ad2c-74ab99ac4150">photos</a><sup>1</sup> from yesterday’s workshop. The wall is crowded with events, questions, sketches, and small clusters of notes. Some parts look orderly. Others are a mess. He zooms in on a section, reads a note, then zooms out again.</p>
+<p>Leon sits at his desk, looking at the <a href="https://flow.prooph-board.com/workspaces/6a1e495d-a382-425c-a440-0503b2dea707/8a7b9b08-a163-4321-ad2c-74ab99ac4150" target="_blank" rel="noopener noreferrer">photos</a><sup>1</sup> from yesterday’s workshop. The wall is crowded with events, questions, sketches, and small clusters of notes. Some parts look orderly. Others are a mess. He zooms in on a section, reads a note, then zooms out again.</p>
 <p>He is trying to put his thoughts into a form that makes sense. Not a workshop report. Claire doesn’t need a list of everything the team did during the day. She wants to know whether the experiment is moving in the right direction, and Leon wants to understand that himself.</p>
 <p>The morning started slowly. Nobody in the team has done Event Storming together before, and the first few minutes felt a little awkward. But once the events began to accumulate, people started connecting things. Questions lead to more questions. Sarah, the shelter director, became part of the discovery rather than someone who simply answers what the team asks.</p>
 <p>That is one of the things Leon keeps thinking about. The team didn’t just collect information from Sarah. They explored the domain with her. And sometimes they discovered that what they think they know is wrong. The microchip is a good example. Caramelo’s story gave them the impression that the chip is checked during the medical examination. Sarah explained that they scan it immediately when an animal arrives. A small correction, perhaps, but it changes the sequence the team had in mind.</p>
@@ -824,12 +824,114 @@ document.addEventListener('DOMContentLoaded', function() {
       <a class="reference-model-cta" href="https://flow.prooph-board.com/workspaces/6a1e495d-a382-425c-a440-0503b2dea707/577e6648-bc16-4cf9-85a0-359ba95b0f39" target="_blank">
         <img class="reference-model-icon" src="${iconSrc}" alt="prooph board" width="24" height="24">
         <span class="reference-model-text">
-          <span class="reference-model-title">Animal Shelter Reference Model</span>
+          <span class="reference-model-title">Shelter Flow Reference Model</span>
           <span class="reference-model-desc">Explore the model the Shelter Flow team designs and uses as specification for Agentic Engineering, on prooph board. Free account required.</span>
         </span>
       </a>
     `);
   }
+});
+</script>
+<style>
+.image-zoom-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  z-index: 9999;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.image-zoom-overlay.visible {
+  display: flex;
+}
+
+.image-zoom-content {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.image-zoom-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  color: hsl(220, 15%, 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.image-zoom-close:hover {
+  background-color: hsl(211, 90%, 95%);
+  transform: scale(1.1);
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var images = document.querySelectorAll('img.img-zoom');
+  
+  images.forEach(function(img) {
+    img.addEventListener('click', function() {
+      var overlay = document.createElement('div');
+      overlay.className = 'image-zoom-overlay';
+      
+      var content = img.cloneNode();
+      content.className = 'image-zoom-content';
+      
+      var closeBtn = document.createElement('button');
+      closeBtn.className = 'image-zoom-close';
+      closeBtn.innerHTML = '×';
+      closeBtn.setAttribute('aria-label', 'Close image');
+      
+      overlay.appendChild(content);
+      overlay.appendChild(closeBtn);
+      document.body.appendChild(overlay);
+      
+      function closeImage() {
+        overlay.classList.remove('visible');
+        setTimeout(function() {
+          overlay.remove();
+        }, 300);
+      }
+      
+      closeBtn.addEventListener('click', closeImage);
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) {
+          closeImage();
+        }
+      });
+      
+      overlay.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          closeImage();
+        }
+      });
+      
+      setTimeout(function() {
+        overlay.classList.add('visible');
+      }, 10);
+      
+      content.focus();
+    });
+  });
 });
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1256,8 +1358,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../design/from-understanding-to-structure.html" class="pagination-link" aria-label="From Understanding to Structure">
-        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Understanding to Structure</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../design/from-storm-to-design.html" class="pagination-link" aria-label="From Storm to Design">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">From Storm to Design</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
