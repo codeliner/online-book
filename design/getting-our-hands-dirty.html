@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>13&nbsp; Why Event Modeling – The Living Specification</title>
+<title>13&nbsp; Getting Our Hands Dirty – The Living Specification</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -219,7 +219,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/why-event-modeling.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Why Event Modeling</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/getting-our-hands-dirty.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Getting Our Hands Dirty</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -355,8 +355,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../design/why-event-modeling.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Why Event Modeling</span></span></a>
+  <a href="../design/getting-our-hands-dirty.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Getting Our Hands Dirty</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -501,9 +501,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/why-event-modeling.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Why Event Modeling</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../design/from-storm-to-design.html">Part III – Design</a></li><li class="breadcrumb-item"><a href="../design/getting-our-hands-dirty.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Getting Our Hands Dirty</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Why Event Modeling</span></h1>
+<h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Getting Our Hands Dirty</span></h1>
 </div>
 
 
@@ -520,19 +520,205 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-getting-our-hands-dirty.png" class="img-fluid figure-img"></p>
+<figcaption>Mina and Chris check the blueprint repo</figcaption>
+</figure>
 </div>
-<div class="callout-title-container flex-fill">
-Coming soon
+<p>Mina and Chris sit together at a desk. The prooph board workspace is open on one screen, the repository of the <a href="https://github.com/proophboard/em-to-code-blueprint">em-to-code blueprint</a><sup>1</sup> on the other. They have already spent some time exploring the Event Model. Now they want to see what happens when they turn it into code.</p>
+<p>Chris opens the repository and starts looking around.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“Okay, so this is the blueprint. It’s TypeScript, but apparently it’s not really an application yet. More like a suggestion of how we could organize our code.”</p>
+</blockquote>
 </div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“That’s probably a good thing. We don’t have to adopt someone else’s framework or architecture. Let’s first understand what it suggests.”</p>
+</blockquote>
 </div>
-<div class="callout-body-container callout-body">
-<p>This chapter is currently being written. It will make the case for Event Modeling as a design discipline, not just a diagram, but a way of thinking about software behavior over time.</p>
+<p>The blueprint looks a little unusual to Mina. She is used to working with components, APIs, and frontend frameworks. Chris has more experience with backend development, but even he expects to find some familiar concepts that aren’t there. No entities, no aggregates, no application services, no ORM. Instead, the structure follows the Event Model.</p>
+<p>They decide not to read the entire repository. That would probably take longer than necessary. They have a concrete example to work with: the Kennel Setup chapter they modeled together with Alex.</p>
+<p>Chris connects their AI agent to the prooph board workspace and opens the Kennel Setup chapter. They want to see whether the agent can use the model as context, rather than having to explain the requirements to it manually.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“Let’s start with Add Kennel. I’ll ask the agent to generate the command using the code generator.”</p>
+</blockquote>
 </div>
+<p>He gives the agent the task. The agent inspects the chapter, identifies the command, and invokes the blueprint’s code generation CLI.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-generate-add-kennel-command.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Generate Add Kennel Command</figcaption>
+</figure>
 </div>
+<p>A few seconds later, Chris looks at the files that have appeared in the repository.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“That’s actually quite a lot of stuff for one command.”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“But it hasn’t implemented anything yet, has it?”</p>
+</blockquote>
+</div>
+<p>They look through the generated structure. There is a place for the command, and its handling. The generator provides the boilerplate and the structure. The command handler itself, however, is still empty.</p>
+<p>Chris looks at the generated files again.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-empty-command-handler.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Empty Command Handler</figcaption>
+</figure>
+</div>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“So the generator knows where everything belongs, but it doesn’t know what the command should actually do.”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“Well, it could know. It has the model. Let’s see whether it can figure that out.”</p>
+</blockquote>
+</div>
+<p>Chris asks the agent to also generate the <span class="u-event">Kennel Added</span> event, <span class="u-information">Kennel List</span> information and a projection case that applies the event. They checked the existing todo list example of the blueprint before, so they already know that these steps are needed.</p>
+<p>Now with all the boilerplate code in place, the agent can implement the <span class="u-command">Add Kennel</span> command handler based on the Given-When-Then scenarios in the corresponding slice on prooph board.</p>
+<p>The agent reads the scenarios and implements the handler. Mina and Chris review the result together. They don’t start writing tests yet. This isn’t about proving that the implementation is correct. They want to understand how much of the work the blueprint and the agent can take over, and where they still need to intervene.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-implemented-command-handler.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Implemented Command Handler</figcaption>
+</figure>
+</div>
+<p>They go back and forth a few times, asking the agent questions about the generated structure and making small changes. When something doesn’t make sense, they ask why it is implemented that way.</p>
+<p>The more they explore, the less interesting the individual files become. What interests them is the relationship between the model, the generated structure, and the implementation.</p>
+<p>They decide to try the CLI playground next. The blueprint comes with a way to invoke commands and queries directly from the terminal. They can add a kennel and then query the Kennel List to see what happens.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“Wait, we can actually run this without setting up a server or a database?”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“Apparently. That’s quite convenient for experimenting.”</p>
+</blockquote>
+</div>
+<p>They invoke Add Kennel and inspect the result. Then they query the Kennel List. The information is stored in the filesystem, so they can see what has changed without having to navigate through an application or inspect a database.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-playground-cli.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Playground CLI used to test GWTs</figcaption>
+</figure>
+</div>
+<p>Mina starts looking at the function responsible for updating the Kennel List. The event drives the state change through a dedicated <code>apply</code> function, grouped by the information it updates.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/part3/ch12-apply-function.png" class="img-zoom img-fluid figure-img"></p>
+<figcaption>Kennel Added Apply Function</figcaption>
+</figure>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“I like this. The Kennel List has its own functions for applying the events. We don’t have to figure out which service is responsible for updating what.”</p>
+</blockquote>
+</div>
+<p>Chris is already thinking about the next experiment.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“What if we add a kennel, change its name, and then remove it? We could see how the information changes after every command.”</p>
+</blockquote>
+</div>
+<p>They do exactly that. They generate code, implement behavior, invoke commands, query information, and inspect the resulting files. When something doesn’t behave as expected, they ask the agent to investigate. Sometimes they discover that their prompt was unclear. Sometimes they find something in the blueprint they hadn’t understood before.</p>
+<p>At some point, Chris remembers something Alex mentioned during the workshop.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“Didn’t Alex say we should try both implementation modes? With and without Event Sourcing?”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“Yes. He said the difference should be quite small. Let’s see if that’s actually true.”</p>
+</blockquote>
+</div>
+<p>They switch to the other implementation mode and repeat some of their experiments.</p>
+<p>It doesn’t take long before they notice the difference. In one mode, events are stored. In the other, they aren’t. But the events still drive the state changes in both modes. The <code>apply</code> functions that update the Kennel List remain essentially the same.</p>
+<p>Mina looks at the two implementations.</p>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“I expected this to be much more complicated. If we don’t store the events, we still use them to update the information. We just don’t keep them afterwards.”</p>
+</blockquote>
+</div>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“So the decision about Event Sourcing doesn’t change how we write most of the code. It changes what we do with the events.”</p>
+</blockquote>
+</div>
+<p>They spend a little more time exploring the blueprint, asking their agent to explain parts of the structure, and trying out different commands. The more familiar they become with it, the more they notice that the blueprint is intentionally incomplete.</p>
+<p>Scattered throughout the files are comments marked <code>@TODO: Discuss ...</code>. Concurrency, error handling, security, and other implementation choices are left for them to decide. The blueprint gives them a structure to start from, but it doesn’t prescribe how Shelter Flow should be built.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“I think I understand why Alex calls this a blueprint now. We get the structure, but we’re supposed to fill in quite a few blanks ourselves.”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“Which is probably better than somebody deciding all of that for us. But we should go through these TODOs before we start building something bigger.”</p>
+</blockquote>
+</div>
+<p>They open a few of the comments and start collecting the questions. How should they structure the API? Which framework should they use? How should they handle concurrency? What about authentication and authorization? And how much of the implementation should the agent be allowed to decide on its own?</p>
+<p>The frontend question quickly turns into a discussion of its own.</p>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“For the frontend, I’d really like to use React. We could keep it simple and build a plain React application. We don’t necessarily need Next.js.”</p>
+</blockquote>
+</div>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“I thought Next.js was the default choice these days?”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“For some applications, sure. But we don’t need to choose a framework just because it’s popular. Let’s first look at what we’re actually building.”</p>
+</blockquote>
+</div>
+<p>They look at the blueprint’s frontend hints. It doesn’t dictate a framework either. Instead, it suggests ways to organize the frontend around the Event Model. Mina likes the idea of keeping the abstractions close to the language they already use in their model.</p>
+<p>If they use React Query, for example, they could have mutation hooks such as <code>useKennelManagementAddKennel(...)</code> and query hooks such as <code>useKennelManagementKennelList()</code>. The names may look a little verbose, but they make it obvious which part of the model the frontend is interacting with. The API would use the same terminology.</p>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“I really like that. When I’m working on the Kennel Management UI, I don’t want to invent another vocabulary. If the model says Add Kennel, that’s what I want to see in the code as well.”</p>
+</blockquote>
+</div>
+<p>Chris nods, although he seems more interested in another question.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“And what about all the implementation details? We can’t put everything into the Event Model, can we?”</p>
+</blockquote>
+</div>
+<p>They return to prooph board and open the details sidebar of one of the model elements. The model itself remains focused on the flow of information and behavior. But each element has a place where they can attach additional documentation.</p>
+<p>They start imagining what they might put there. API details. Validation rules that are relevant to the implementation. Decisions about how a particular command is handled. Technical constraints that an agent needs to know when implementing a slice.</p>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“That’s actually quite useful. We can keep the model readable, but still give the agent the details it needs. And we don’t have to put all of that into the flow itself.”</p>
+</blockquote>
+</div>
+<p>Chris looks at the growing list of questions they have collected.</p>
+<div class="quote-chris">
+<blockquote class="blockquote">
+<p>“Okay, so we have the blueprint, we have the model, and we have an agent that can help us implement things. But we still need to decide how we want to build Shelter Flow.”</p>
+</blockquote>
+</div>
+<div class="quote-mina">
+<blockquote class="blockquote">
+<p>“Exactly. I think we’ve seen enough to start making those decisions. But let’s not rush through them. Some of these choices will affect how we work for the next three months.”</p>
+</blockquote>
+</div>
+<p>They close the repository for now. Their first experiments have given them a starting point, but the blueprint is only part of the story. Before they can turn Kennel Management into a working application, they need to decide how the pieces fit together, which conventions they want to establish, and what they expect the model to tell an agent about the implementation.</p>
+<hr>
+<ol type="1">
+<li>Open Source repository on Github demonstrating how an Event Model can be translated to source code.</li>
+</ol>
 
 
 
